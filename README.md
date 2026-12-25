@@ -4,6 +4,10 @@
 
 CertGuard is a certificate-of-insurance and vendor document tracker for general contractors, property managers, and project teams. See what is missing or expiring, review new documents, and follow up before a renewal slips through.
 
+
+
+https://github.com/user-attachments/assets/900e1e1e-e79b-4c98-808a-8a42776b8a09
+
 **[Watch the 50-second demo](./certguard-demo.mp4)** · **[Request a walkthrough with Dimas on Telegram](https://t.me/Dimasadicahya)**
 
 [![Play the CertGuard demo](./certguard-cover.jpg)](./certguard-demo.mp4)
