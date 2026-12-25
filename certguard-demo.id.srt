@@ -1,0 +1,31 @@
+1
+00:00:00,480 --> 00:00:04,379
+Asuransi vendor kedaluwarsa. Siapa yang mengeceknya sebelum proyek berikutnya?
+
+2
+00:00:05,420 --> 00:00:11,204
+CertGuard menampilkan dokumen yang kurang, masa berlaku, dan item yang perlu ditindak dalam satu layar.
+
+3
+00:00:12,020 --> 00:00:14,429
+Buka profil vendor dan unggah sertifikatnya.
+
+4
+00:00:15,350 --> 00:00:20,439
+CertGuard membaca detail polis ke kolom yang bisa diedit. Periksa sebelum menyimpan.
+
+5
+00:00:22,200 --> 00:00:26,282
+Pengajuan baru masuk antrean peninjauan. Tim lo yang memutuskan mana yang disetujui.
+
+6
+00:00:28,780 --> 00:00:33,244
+Siapkan pengingat perpanjangan, atau ekspor laporan proyek untuk audit berikutnya.
+
+7
+00:00:35,180 --> 00:00:40,584
+Dari HP, vendor bisa melihat dokumen yang kurang dan mengunggah penggantinya lewat tautan mereka.
+
+8
+00:00:43,330 --> 00:00:47,069
+Mau lihat demo buat tim lo? Hubungi Dimas di Telegram.

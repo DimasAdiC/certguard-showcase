@@ -1,0 +1,31 @@
+1
+00:00:00,480 --> 00:00:04,379
+A vendor's insurance expired. Who catches it before the next job?
+
+2
+00:00:05,420 --> 00:00:11,204
+CertGuard puts missing documents, upcoming expirations, and items needing attention in one view.
+
+3
+00:00:12,020 --> 00:00:14,429
+Open a vendor and upload their certificate.
+
+4
+00:00:15,350 --> 00:00:20,439
+CertGuard reads the policy details into editable fields. Check them before you save.
+
+5
+00:00:22,200 --> 00:00:26,282
+New submissions go to a review queue, so your team decides what to approve.
+
+6
+00:00:28,780 --> 00:00:33,244
+Prepare a renewal reminder, or export a project report for your next audit.
+
+7
+00:00:35,180 --> 00:00:40,584
+On their phone, vendors can see what is missing and upload a replacement through their own link.
+
+8
+00:00:43,330 --> 00:00:47,069
+Want a walkthrough for your team? Message Dimas on Telegram.
