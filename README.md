@@ -4,19 +4,17 @@
 
 CertGuard is a certificate-of-insurance and vendor document tracker for general contractors, property managers, and project teams. See what is missing or expiring, review new documents, and follow up before a renewal slips through.
 
+https://github.com/user-attachments/assets/7eb0279e-b2a5-4cb9-b980-ad8403b8b603
 
+**[Request a walkthrough with Dimas on Telegram](https://t.me/Dimasadicahya)**
 
-https://github.com/user-attachments/assets/900e1e1e-e79b-4c98-808a-8a42776b8a09
+This 23-second motion demo uses sample data, on-screen English text, and recorded sound effects. For a closer look at the interface, see the [50-second walkthrough](./certguard-demo.mp4) with [English](./certguard-demo.en.srt) and [Indonesian subtitles](./certguard-demo.id.srt).
 
-**[Watch the 50-second demo](./certguard-demo.mp4)** · **[Request a walkthrough with Dimas on Telegram](https://t.me/Dimasadicahya)**
-
-[![Play the CertGuard demo](./certguard-cover.jpg)](./certguard-demo.mp4)
-
-The demo uses sample data. The video has English voice-over and on-screen captions. [Indonesian subtitles](./certguard-demo.id.srt) and [English captions](./certguard-demo.en.srt) are also available as SRT files.
+Sound effects: [paper](https://freesound.org/people/Tomoyo%20Ichijouji/sounds/211246/), [click](https://freesound.org/people/FOSSarts/sounds/750587/), [tap](https://freesound.org/people/AidanSounds/sounds/704935/), [room tone](https://freesound.org/people/IENBA/sounds/751315/), and [shuffle](https://freesound.org/people/mohomran/sounds/180244/) (CC0).
 
 ## From upload to review
 
-| Step | What the demo shows |
+| Step | What CertGuard does |
 | --- | --- |
 | Find what needs attention | See expired, expiring, and missing documents from the dashboard. |
 | Bring in the certificate | Upload a PDF and check the extracted policy details in editable fields before saving. |
